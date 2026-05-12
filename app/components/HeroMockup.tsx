@@ -25,7 +25,7 @@ export default function HeroMockup() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/mealplan/page-1.png"
-          alt="A real Dishlist printed meal plan — Easy Weeknight Italian Dinners, 7 days, 2 servings"
+          alt="A real Dishlist printed meal plan: Easy Weeknight Italian Dinners, 7 days, 2 servings"
           className="block w-full h-auto"
         />
       </div>

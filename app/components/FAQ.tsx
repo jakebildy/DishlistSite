@@ -5,19 +5,19 @@ import { useState } from "react";
 const FAQS = [
   {
     q: "What exactly does a Dishlist plan look like?",
-    a: "One sheet of paper — front and back if you'd like — with a week of dinners, the ingredients you need, the deals you're running this week, and a per-meal cost. It's designed to look like something a thoughtful neighbor wrote, not a marketing ad. The shopper grabs it on the way in and walks the aisles with it.",
+    a: "One sheet of paper, front and back if you'd like, with a week of dinners, the ingredients you need, the deals you're running this week, and a per-meal cost. It's designed to look like something a thoughtful neighbor wrote, not a marketing ad. The shopper grabs it on the way in and walks the aisles with it.",
   },
   {
-    q: "Why printed? Isn't everything moving digital?",
-    a: "Print is still where most US grocery shoppers actually plan: industry research consistently shows roughly 8 in 10 shoppers check circulars for weekly grocery deals, and about 74% consult their print circular for lower-priced specials. We meet shoppers in the format they already use — and the same plan flows to a phone via QR for anyone who'd rather have it digitally.",
+    q: "Why printed and in-store, not just an app?",
+    a: "Because that's where the decision actually happens. 85% of shoppers decide what they're going to eat the same day they eat it (Acosta / Technomic), which means most are figuring out dinner with a cart in their hand. A printed plan at the entrance puts the answer in front of them at exactly that moment.",
   },
   {
     q: "How does it use our real prices and deals?",
-    a: "We ingest your SKU catalog, weekly flyer, and live pricing — plus, optionally, loyalty offers. Dishlist only ever uses ingredients you actually carry, and prefers items that are on sale this week. Plans regenerate every week with your new flyer.",
+    a: "We ingest your SKU catalog, weekly flyer, and live pricing, plus optionally loyalty offers. Dishlist only ever uses ingredients you actually carry, and prefers items that are on sale this week. Plans regenerate every week with your new flyer.",
   },
   {
     q: "Is this proven to lift basket size?",
-    a: "We won't fabricate a number for you. The mechanism behind it is well documented though: shoppable recipe platforms in online grocery already fill the cart with the full ingredient list of a meal (Jow's shoppable recipes place an average of 70% of products in the cart at checkout, for example), and a printed in-store version of the same idea is designed to do the equivalent in person. We'd love to scope a measured pilot with you.",
+    a: "The pattern is well-documented in online grocery: full-meal recipe carts have shown ~30% larger basket sizes (MikMak / SideChef), Jow's shoppable recipes place an average of 70% of products in the customer's cart at checkout (Grocery Dive on the Kroger partnership), and RecipeToTable users average a $118 basket versus $90 for shoppers without it. We won't claim a precise number for the in-store printed version until we measure it with you. But we'd be the first to want to.",
   },
   {
     q: "What do you need from us to run a pilot?",
@@ -25,7 +25,7 @@ const FAQS = [
   },
   {
     q: "Will it push shoppers toward only the cheapest items?",
-    a: "No. The optimizer respects margin and merchandising guardrails you set per category. You can weight house brands, fresh, and high-velocity SKUs to steer the plan toward your strategy — Dishlist isn't trying to shrink the basket, it's trying to fill it.",
+    a: "No. The optimizer respects margin and merchandising guardrails you set per category. You can weight house brands, fresh, and high-velocity SKUs to steer the plan toward your strategy. Dishlist isn't trying to shrink the basket, it's trying to fill it.",
   },
   {
     q: "Where does shopper data live?",
@@ -47,7 +47,7 @@ export default function FAQ() {
           </h2>
           <p className="mt-5 text-forest-800/80 leading-relaxed">
             Don't see your question? Bring it to the meeting. We keep these
-            conversations concrete — and we don't make things up.
+            conversations concrete, and we don't make things up.
           </p>
         </div>
         <div className="lg:col-span-8 divide-y divide-forest-700/10 rounded-3xl border border-forest-700/10 bg-white">

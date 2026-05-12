@@ -1,39 +1,50 @@
+import { Reveal, RevealStagger, FadeUpItem } from "./Motion";
+
 export default function HowItWorks() {
   return (
     <section id="how" className="section py-20 md:py-28">
       <div className="container-1200">
-        <div className="max-w-2xl">
+        <Reveal className="max-w-2xl">
           <span className="eyebrow">How it works</span>
           <h2 className="mt-4 font-serif-display text-[34px] md:text-[46px] leading-[1.05] tracking-[-0.02em] font-semibold text-forest-900">
             Plug in your data. Print a plan. Watch the cart fill.
           </h2>
           <p className="mt-5 text-forest-800/80 leading-relaxed">
             Dishlist is built specifically for grocery retailers. The output
-            isn't yet another app to download — it's a clean, printable handout
+            isn't yet another app to download. It's a clean, printable handout
             shoppers actually pick up on the way in.
           </p>
-        </div>
+        </Reveal>
 
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-5">
-          <Step
-            num="01"
-            title="Connect your store data"
-            body="We ingest your SKU catalog, weekly flyer, live prices and (optionally) loyalty offers. Standard CSV / JSON feeds work — no rewrites required."
-            chips={["SKUs", "Flyer / circular", "Prices", "Loyalty offers"]}
-          />
-          <Step
-            num="02"
-            title="Generate weekly meal plans"
-            body="Dishlist composes recipes that fit real households — budget, household size, weeknight time, allergens — and only uses ingredients your store carries this week."
-            chips={["Budget-aware", "Diet filters", "Real ingredients"]}
-          />
-          <Step
-            num="03"
-            title="Print and hand it out"
-            body="Plans go on a rack at the entrance, slip inside the weekly flyer, hand off at the register, or fly to a shopper's phone via QR. One page. One trip."
-            chips={["In-store rack", "Flyer insert", "QR to phone"]}
-          />
-        </div>
+        <RevealStagger
+          className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-5"
+          stagger={0.1}
+        >
+          <FadeUpItem>
+            <Step
+              num="01"
+              title="We connect to your products, prices and deals"
+              body="All we need from you is your site with products on it, plus how often your deals change. We take it from there, pulling your real catalog, your real prices, and your current promotions."
+              chips={[]}
+            />
+          </FadeUpItem>
+          <FadeUpItem>
+            <Step
+              num="02"
+              title="Generate weekly meal plans"
+              body="Dishlist provides real recipes that fit real households and only uses ingredients your store carries this week."
+              chips={[]}
+            />
+          </FadeUpItem>
+          <FadeUpItem>
+            <Step
+              num="03"
+              title="Print and hand it out"
+              body="Plans go on a rack at the entrance. One page that walks a shopper through the week, with the grocery list already done."
+              chips={[]}
+            />
+          </FadeUpItem>
+        </RevealStagger>
 
         <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
           <DataLine
@@ -88,7 +99,7 @@ export default function HowItWorks() {
                 <path d="M7 18v2M17 18v2" />
               </svg>
             }
-            label="Designed for print first &mdash; beautiful on paper, scannable on phone"
+            label="Designed for print first, beautiful on paper, scannable on phone"
           />
         </div>
       </div>
@@ -148,13 +159,7 @@ function Step({
   );
 }
 
-function DataLine({
-  icon,
-  label,
-}: {
-  icon: React.ReactNode;
-  label: string;
-}) {
+function DataLine({ icon, label }: { icon: React.ReactNode; label: string }) {
   return (
     <div className="flex items-start gap-3 rounded-xl border border-dashed border-forest-700/20 bg-cream-100/40 px-4 py-3">
       <span className="mt-0.5 grid h-6 w-6 place-items-center rounded-full bg-forest-700 text-cream-50">

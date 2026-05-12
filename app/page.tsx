@@ -3,7 +3,6 @@ import Hero from "./components/Hero";
 import ShopperProblem from "./components/Personalization";
 import MealPlanAnatomy from "./components/ProblemSolution";
 import HowItWorks from "./components/HowItWorks";
-import WhyItWorks from "./components/ImpactSection";
 import WhereItLives from "./components/Integrations";
 import FAQ from "./components/FAQ";
 import BookMeeting from "./components/DemoCTA";
@@ -17,10 +16,8 @@ export default function Home() {
       <ShopperProblem />
       <MealPlanAnatomy />
       <HowItWorks />
-      <WhyItWorks />
-      <WhereItLives />
-      <FAQ />
-      <BookMeeting />
+      {/* <FAQ /> */}
+      {/* <BookMeeting /> */}
       <Footer />
     </main>
   );

@@ -28,8 +28,8 @@ export default function Integrations() {
             </h2>
             <p className="mt-5 text-cream-50/80 leading-relaxed max-w-2xl">
               Dishlist is print-first, but the same plan flows naturally into
-              the formats your store already runs. You decide where it shows up
-              — we make sure it looks great in every one.
+              the formats your store already runs. You decide where it shows up.
+              We make sure it looks great in every one.
             </p>
           </div>
         </div>
@@ -116,23 +116,6 @@ export default function Integrations() {
           />
         </div>
 
-        <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
-          <Footnote
-            stat="80%+"
-            body="of shoppers frequently check circulars for weekly grocery deals."
-            source="Vericast"
-          />
-          <Footnote
-            stat="71%"
-            body="of households plan some evening meals in advance — they want the plan, they just don't have one."
-            source="NPD Group"
-          />
-          <Footnote
-            stat="13%"
-            body="annual growth in refrigerated private-label foods — exactly what a Dishlist plan can showcase."
-            source="Empower, 2025"
-          />
-        </div>
       </div>
     </section>
   );

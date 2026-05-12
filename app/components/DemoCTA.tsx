@@ -1,8 +1,8 @@
-// Repurposed: "Book a meeting" final CTA. Button is a dummy for now.
+// Repurposed: "Contact us" final CTA. Opens mailto:team@dishlist.org.
 export default function DemoCTA() {
   return (
     <section
-      id="book"
+      id="contact"
       className="section py-20 md:py-28 relative overflow-hidden"
     >
       <div
@@ -16,22 +16,22 @@ export default function DemoCTA() {
       <div className="container-1200">
         <div className="rounded-[28px] border border-forest-700/10 bg-white p-8 md:p-14 shadow-card grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7">
-            <span className="eyebrow">Book a meeting</span>
+            <span className="eyebrow">Contact us</span>
             <h2 className="mt-4 font-serif-display text-[36px] md:text-[52px] leading-[1.02] tracking-[-0.02em] font-semibold text-forest-900">
               See what a Dishlist plan looks like with{" "}
-              <span className="italic gradient-text">your prices.</span>
+              <span className="italic gradient-text">your products.</span>
             </h2>
             <p className="mt-5 max-w-xl text-forest-800/80 leading-relaxed">
-              Send us a sample SKU file and we'll come to the meeting with a
-              real Dishlist plan built from your products and this week's deals.
-              30 minutes, no slides — just the plan.
+              Send us a sample SKU file and we'll come to the conversation
+              with a real Dishlist plan built from your products and this
+              week's deals.
             </p>
 
             <ul className="mt-7 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-forest-800">
               <Tick>A plan built on your real data</Tick>
               <Tick>The basket math, walked through with your team</Tick>
               <Tick>A look at how it prints, racks, and scans</Tick>
-              <Tick>No deck. No NDA needed for a first meeting.</Tick>
+              <Tick>No deck. No NDA needed for a first conversation.</Tick>
             </ul>
           </div>
 
@@ -41,18 +41,18 @@ export default function DemoCTA() {
                 Ready when you are
               </div>
               <div className="mt-2 font-serif-display text-[24px] leading-snug tracking-[-0.01em] font-semibold text-forest-900">
-                Grab a 30-minute slot.
+                Drop us a line.
               </div>
               <p className="mt-2 text-sm text-forest-800/75">
-                We'll send a calendar link after you click — and a short note
-                with the data we'd need to build the live demo.
+                Email us and we'll reply with a short note about the data
+                we'd need to build a live demo on your catalog.
               </p>
 
-              <button
-                type="button"
+              <a
+                href="mailto:team@dishlist.org"
                 className="btn-primary mt-5 w-full justify-center text-base py-3.5"
               >
-                Book a meeting
+                Contact us
                 <svg
                   width="14"
                   height="14"
@@ -65,13 +65,15 @@ export default function DemoCTA() {
                 >
                   <path d="M5 12h14M13 5l7 7-7 7" />
                 </svg>
-              </button>
+              </a>
 
               <div className="mt-4 flex items-center justify-center gap-2 text-[11px] text-forest-700/60">
                 <span className="h-1 w-1 rounded-full bg-forest-700/40" />
-                Or email{" "}
-                <a href="#" className="underline underline-offset-2">
-                  hello@dishlist.org
+                <a
+                  href="mailto:team@dishlist.org"
+                  className="underline underline-offset-2"
+                >
+                  team@dishlist.org
                 </a>
               </div>
             </div>

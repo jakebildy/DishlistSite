@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title:
-    "Dishlist for Grocers — Printed meal plans built from your real prices",
+    "Dishlist for Grocers: Printed meal plans built from your real prices",
   description:
     "Dishlist turns your store's products, weekly deals and prices into printed in-store meal plans with full grocery lists. Help shoppers answer 'what's for dinner' and fill their cart on the way there.",
   metadataBase: new URL("https://dishlist.org"),
@@ -30,12 +30,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link
-          rel="preconnect"
-          href="https://rsms.me/"
-          crossOrigin="anonymous"
-        />
-        <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
@@ -43,7 +37,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;500;600;700;800;900&display=swap"
           rel="stylesheet"
         />
       </head>

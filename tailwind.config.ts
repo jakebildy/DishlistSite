@@ -38,8 +38,7 @@ const config: Config = {
       },
       fontFamily: {
         sans: [
-          "InterVariable",
-          "Inter",
+          "Kumbh Sans",
           "system-ui",
           "-apple-system",
           "Segoe UI",
@@ -49,8 +48,7 @@ const config: Config = {
           "sans-serif",
         ],
         display: [
-          "InterVariable",
-          "Inter",
+          "Kumbh Sans",
           "system-ui",
           "-apple-system",
           "Segoe UI",

@@ -16,7 +16,7 @@ export default function Footer() {
           </a>
           <p className="mt-4 max-w-sm text-sm text-forest-800/75">
             Printed in-store meal plans built from your real products, deals
-            and prices. Designed to answer the dinner question — and grow the
+            and prices. Designed to answer the dinner question, and grow the
             basket while it's at it.
           </p>
         </div>
@@ -30,7 +30,7 @@ export default function Footer() {
         <Col title="More">
           <FLink href="#placement">Where it lives</FLink>
           <FLink href="#faq">FAQ</FLink>
-          <FLink href="#book">Book a meeting</FLink>
+          <FLink href="mailto:team@dishlist.org">Contact us</FLink>
         </Col>
         <Col title="Sources">
           <FLink href="https://www.fmi.org/our-research/food-industry-facts">

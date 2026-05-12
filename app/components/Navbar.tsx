@@ -55,8 +55,8 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 md:flex">
-          <a href="#book" className="btn-primary">
-            Book a meeting
+          <a href="mailto:team@dishlist.org" className="btn-primary">
+            Contact us
             <svg
               width="14"
               height="14"
@@ -111,11 +111,11 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="#book"
+              href="mailto:team@dishlist.org"
               onClick={() => setOpen(false)}
               className="btn-primary mt-2 w-full"
             >
-              Book a meeting
+              Contact us
             </a>
           </div>
         </div>

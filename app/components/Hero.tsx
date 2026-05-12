@@ -1,4 +1,5 @@
 import HeroMockup from "./HeroMockup";
+import { HeroIntro, HeroItem, FadeIn, Reveal } from "./Motion";
 
 export default function Hero() {
   return (
@@ -17,90 +18,100 @@ export default function Hero() {
       </div>
 
       <div className="container-1200 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <div className="lg:col-span-6">
-          <span className="eyebrow">
-            <span className="h-1.5 w-1.5 rounded-full bg-ember-500" />
-            A new shelf-talker for grocery
-          </span>
+        <HeroIntro className="lg:col-span-6">
+          <HeroItem>
+            <span className="eyebrow">
+              <span className="h-1.5 w-1.5 rounded-full bg-ember-500" />
+              A new shelf-talker for grocery
+            </span>
+          </HeroItem>
 
-          <h1 className="mt-5 font-serif-display text-[44px] sm:text-[56px] md:text-[64px] leading-[1.0] tracking-[-0.02em] font-semibold text-forest-900">
-            Give your shoppers{" "}
-            <span className="italic gradient-text">dinner.</span>{" "}
-            Take home a bigger basket.
-          </h1>
+          <HeroItem>
+            <h1 className="mt-5 font-serif-display text-[44px] sm:text-[56px] md:text-[64px] leading-[1.0] tracking-[-0.02em] font-semibold text-forest-900">
+              Give your shoppers{" "}
+              <span className="italic gradient-text">dinner.</span>{" "}
+              Take home a bigger basket.
+            </h1>
+          </HeroItem>
 
-          <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-forest-800/80">
-            Dishlist prints in-store meal plans built from your real products,
-            weekly deals and prices — each one a full week of dinners with the
-            grocery list already done. Shoppers grab the page, walk the aisles,
-            and fill their cart.
-          </p>
+          <HeroItem>
+            <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-forest-800/80">
+              Dishlist prints in-store meal plans built from your real
+              products, weekly deals and prices. Each one is a full week of
+              dinners with the grocery list already done. Shoppers grab the
+              page, walk the aisles, and fill their cart.
+            </p>
+          </HeroItem>
 
-          <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <a href="#book" className="btn-primary">
-              Book a meeting
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M5 12h14M13 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="#product" className="btn-secondary">
-              See a sample plan
-            </a>
-          </div>
+          <HeroItem>
+            <div className="mt-8 flex flex-col sm:flex-row gap-3">
+              <a href="mailto:team@dishlist.org" className="btn-primary">
+                Contact us
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#product" className="btn-secondary">
+                See a sample plan
+              </a>
+            </div>
+          </HeroItem>
 
-          <AsSeenOnStrip />
+          <HeroItem>
+            <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
+              <Stat
+                value="85%"
+                label="of shoppers decide what to eat the same day"
+                source="Acosta / Technomic"
+              />
+              <Stat
+                value="44%"
+                label="would regularly buy from a store that helps with meal planning"
+                source="Deloitte"
+              />
+              <Stat
+                value="+30%"
+                label="basket size when shoppers add a full-meal recipe to cart"
+                source="MikMak / SideChef"
+              />
+            </div>
+          </HeroItem>
+        </HeroIntro>
 
-          <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
-            <Stat
-              value="$170"
-              label="avg. US household grocery spend / week"
-              source="FMI, 2025"
-            />
-            <Stat
-              value="53%"
-              label="of shoppers say meal planning is a pain point"
-              source="Progressive Grocer"
-            />
-            <Stat
-              value="2h 32m"
-              label="couples spend deciding 'what to eat' per week"
-              source="Seated app survey"
-            />
-          </div>
-        </div>
-
-        <div className="lg:col-span-6">
+        <FadeIn delay={0.2} duration={0.9} className="lg:col-span-6">
           <HeroMockup />
-        </div>
+        </FadeIn>
       </div>
+
+      <Reveal delay={0.1} className="container-1200 mt-16 md:mt-20">
+        <AsSeenOnStrip />
+      </Reveal>
     </section>
   );
 }
 
 function AsSeenOnStrip() {
   return (
-    <div className="mt-8 inline-flex flex-wrap items-center gap-x-5 gap-y-2 rounded-full border border-forest-700/10 bg-white/80 pl-4 pr-5 py-2 shadow-soft">
-      <span className="text-[10px] uppercase tracking-[0.22em] text-forest-700/65">
+    <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
+      <span className="text-[10px] uppercase tracking-[0.22em] text-forest-700/55">
         As seen on
       </span>
-      <span aria-hidden="true" className="h-4 w-px bg-forest-700/15" />
       <DailyHiveWordmark />
-      <span aria-hidden="true" className="h-4 w-px bg-forest-700/15" />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/press/curiocity.svg"
         alt="Curiocity"
-        className="h-[14px] w-auto opacity-90"
+        className="h-[15px] w-auto opacity-80"
       />
     </div>
   );
@@ -111,7 +122,7 @@ function DailyHiveWordmark() {
     <span
       aria-label="Daily Hive"
       className="select-none leading-none tracking-[-0.04em] text-[18px] font-black"
-      style={{ fontFamily: '"Inter", system-ui, sans-serif' }}
+      style={{ fontFamily: '"Kumbh Sans", system-ui, sans-serif' }}
     >
       <span style={{ color: "#0A1F45" }}>Daily</span>
       <span style={{ color: "#19C6DE" }}>Hive</span>
