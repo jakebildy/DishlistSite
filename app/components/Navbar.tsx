@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Logo from "./Logo";
 
 const NAV_LINKS = [
   { href: "#problem", label: "The problem" },
@@ -24,18 +23,20 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
+      className={`fixed inset-x-0 top-0 z-50 bg-white transition-all duration-300 ${
         scrolled
-          ? "border-b border-forest-700/10 glass"
-          : "border-b border-transparent"
+          ? "border-b border-forest-700/10 shadow-soft"
+          : "border-b border-forest-700/5"
       }`}
     >
       <div className="container-1200 flex items-center justify-between px-6 py-3 md:px-10 lg:px-14">
         <a href="#top" className="flex items-center gap-2 text-forest-900">
-          <Logo className="h-7 w-7" />
-          <span className="font-semibold tracking-tight text-[17px]">
-            Dishlist
-          </span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/brand/dishlist-wordmark.svg"
+            alt="Dishlist"
+            className="h-7 w-auto mix-blend-multiply"
+          />
           <span className="rounded-full border border-forest-700/15 bg-white/70 px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.16em] text-forest-700">
             for Grocers
           </span>
@@ -97,7 +98,7 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <div className="md:hidden border-t border-forest-700/10 glass">
+        <div className="md:hidden border-t border-forest-700/10 bg-white">
           <div className="container-1200 px-6 py-4 flex flex-col gap-2">
             {NAV_LINKS.map((l) => (
               <a

@@ -1,15 +1,15 @@
-import Logo from "./Logo";
-
 export default function Footer() {
   return (
     <footer className="section pt-12 pb-10 border-t border-forest-700/10 bg-cream-50">
       <div className="container-1200 grid grid-cols-2 md:grid-cols-5 gap-8">
         <div className="col-span-2">
           <a href="#top" className="flex items-center gap-2 text-forest-900">
-            <Logo className="h-7 w-7" />
-            <span className="font-semibold tracking-tight text-[17px]">
-              Dishlist
-            </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/brand/dishlist-wordmark.svg"
+              alt="Dishlist"
+              className="h-7 w-auto mix-blend-multiply"
+            />
             <span className="rounded-full border border-forest-700/15 bg-white/70 px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.16em] text-forest-700">
               for Grocers
             </span>

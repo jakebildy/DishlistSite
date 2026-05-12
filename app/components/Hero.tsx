@@ -58,6 +58,8 @@ export default function Hero() {
             </a>
           </div>
 
+          <AsSeenOnStrip />
+
           <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
             <Stat
               value="$170"
@@ -82,6 +84,38 @@ export default function Hero() {
         </div>
       </div>
     </section>
+  );
+}
+
+function AsSeenOnStrip() {
+  return (
+    <div className="mt-8 inline-flex flex-wrap items-center gap-x-5 gap-y-2 rounded-full border border-forest-700/10 bg-white/80 pl-4 pr-5 py-2 shadow-soft">
+      <span className="text-[10px] uppercase tracking-[0.22em] text-forest-700/65">
+        As seen on
+      </span>
+      <span aria-hidden="true" className="h-4 w-px bg-forest-700/15" />
+      <DailyHiveWordmark />
+      <span aria-hidden="true" className="h-4 w-px bg-forest-700/15" />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/press/curiocity.svg"
+        alt="Curiocity"
+        className="h-[14px] w-auto opacity-90"
+      />
+    </div>
+  );
+}
+
+function DailyHiveWordmark() {
+  return (
+    <span
+      aria-label="Daily Hive"
+      className="select-none leading-none tracking-[-0.04em] text-[18px] font-black"
+      style={{ fontFamily: '"Inter", system-ui, sans-serif' }}
+    >
+      <span style={{ color: "#0A1F45" }}>Daily</span>
+      <span style={{ color: "#19C6DE" }}>Hive</span>
+    </span>
   );
 }
 
